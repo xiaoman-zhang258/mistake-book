@@ -3844,7 +3844,31 @@ const SEED = [
     right:"这是盐析，且通常可逆：盐析主要改变蛋白质的溶解度，没有破坏蛋白质的空间结构；加水后可恢复溶解。",
     why:"间隔回忆时未能提取“盐析—可逆”的判断，说明把盐析与变性、水解的可逆性区别还没有稳定保持。",
     fix:"记三分法：盐析=溶解度改变、结构通常未破坏、可逆；变性=空间结构改变、通常不可逆；水解=肽键断裂、不可逆。看到“加水又溶解”优先判盐析。"
+  },  {
+    id: 454, subject:"英语", date:"2026-12-07",
+    q:"The policy may impose heavy costs on small businesses. 句中 impose heavy costs on 的意思是什么？",
+    mine:"增加大量支出",
+    right:"使小企业承担高昂成本；把沉重成本施加给小企业",
+    why:"再次只抓到 costs 的“支出”义，没有识别 impose A on B 的施加方向，也漏掉 on 后的小企业是承担者。",
+    fix:"看到 A impose costs/burdens/taxes on B，先确认 B 是承担者，再译成“使B承担……”，不要只译成“增加支出”。"
   },
+  {
+    id: 455, subject:"英语", date:"2026-12-07",
+    q:"Several parents took issue with the decision to shorten the library's opening hours. 句中 took issue with 的意思是什么？",
+    mine:"讨论……主题",
+    right:"对……有异议；反对；质疑",
+    why:"把 issue 的名词义“议题”套进固定搭配，未识别 take issue with 表示反对或质疑。",
+    fix:"take issue with + decision/claim/argument = 对决定、说法或论证提出异议；不要按 issue 的普通名词义拆开。"
+  },
+  {
+    id: 456, subject:"英语", date:"2026-12-07",
+    q:"Students with documented medical conditions may be exempt from certain physical activities. 句中 be exempt from 的意思是什么？",
+    mine:"不会",
+    right:"免除；获准不必参加或承担……",
+    why:"未识别 exempt from 固定搭配，未提取“免除某项义务、要求或活动”的意思。",
+    fix:"be exempt from + duty/tax/requirement/activity = 因规定或特殊情况而不必承担或参加某事。"
+  },
+
 ];
 
 let data = load();
