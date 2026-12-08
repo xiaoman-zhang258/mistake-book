@@ -3916,6 +3916,14 @@ const SEED = [
     why:"尚未识别 underpin 的固定义，把它当作陌生词，无法从句中提取‘为合作提供基础’的关系。",
     fix:"underpin + theory/policy/cooperation/success = 在背后提供基础或支撑；看到抽象名词作宾语时优先判断为‘构成基础’。"
   },
+  {
+    id: 463, subject:"数学", date:"2026-12-08",
+    q:"求 y=3sin x+2cos x 的导数。",
+    mine:"cos x−2sin x",
+    right:"y′=3cos x−2sin x",
+    why:"分别求导时记住了 sin x→cos x、cos x→−sin x，但漏掉了前面的常数倍3。",
+    fix:"使用常数倍法则：(k·u)′=k·u′；先保留系数，再替换基本函数的导数。"
+  },
 
 ];
 
